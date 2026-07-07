@@ -5,7 +5,7 @@ A python library for providing PyTorch compatible colour representation utilitie
 Pretrained weights for PyTorch networks are available from my research group where they are hosted and downloadable from the following format of URL:
 `https://cvl.cs.nott.ac.uk/resources/kaleidoscope/backbones/<network>/<colour_space>.pth`
 
-## available weights
+## available weights (Requires major fixes)
 - ResNet
   - 50: [RGB](https://cvl.cs.nott.ac.uk/resources/kaleidoscope/backbones/resnet50/rgb.pth), [HSV](https://cvl.cs.nott.ac.uk/resources/kaleidoscope/backbones/resnet50/hsv.pth), [H2SV](https://cvl.cs.nott.ac.uk/resources/kaleidoscope/backbones/resnet50/h2sv.pth), [L\*a\*b\*](https://cvl.cs.nott.ac.uk/resources/kaleidoscope/backbones/resnet50/lab.pth), [L\*u\*v\*](https://cvl.cs.nott.ac.uk/resources/kaleidoscope/backbones/resnet50/luv.pth), [YUV](https://cvl.cs.nott.ac.uk/resources/kaleidoscope/backbones/resnet50/yuv.pth)
   - 101: [RGB](https://cvl.cs.nott.ac.uk/resources/kaleidoscope/backbones/resnet101/rgb.pth), [H2SV](https://cvl.cs.nott.ac.uk/resources/kaleidoscope/backbones/resnet101/h2sv.pth)
